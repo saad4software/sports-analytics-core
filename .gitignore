@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.DS_Store
+.idea/
+.pytest_cache/
+# ML checkpoints and video assets (keep out of the repo)
+*.pt
+*.mp4
+
+# Virtual environments
+.venv
